@@ -1,44 +1,52 @@
-// Game data with all 5 Roblox projects
+// Game data with all 6 projects with real names and images
 const gameData = [
     {
-        title: 'Game Project 1',
+        title: 'Build A Brainrot',
         role: 'Scripter & Game Tester',
         description: 'Developed scripts and tested gameplay mechanics. Ensured smooth performance and bug-free experience.',
         link: 'https://www.roblox.com/share?code=ab27f8e48142c245b40d34444d5dc8bb&type=ExperienceDetails&stamp=1777289994125',
-        icon: '🎮',
+        image: 'game1.png',
         tags: ['#Scripting', '#Testing', '#GameDev']
     },
     {
-        title: 'Game Project 2',
+        title: 'Anime Soul Union',
         role: 'UI Designer & Developer',
         description: 'Designed and implemented modern UI elements. Created intuitive interfaces that enhanced user engagement.',
         link: 'https://www.roblox.com/share?code=7a99afba1126b54588e8e94283e6149f&type=ExperienceDetails&stamp=1777290066228',
-        icon: '🎨',
+        image: 'game2.png',
         tags: ['#UI Design', '#Development', '#UX']
     },
     {
-        title: 'Game Project 3',
+        title: 'Escape Cupid\'s Wrath',
         role: 'Full Stack Developer',
         description: 'Contributed to game development with scripting and testing. Optimized performance and fixed critical bugs.',
         link: 'https://www.roblox.com/share?code=8a80a1a2a7217b4795201521859812b5&type=ExperienceDetails&stamp=1777290140612',
-        icon: '⚙️',
+        image: 'game3.png',
         tags: ['#Development', '#Testing', '#Optimization']
     },
     {
-        title: 'Game Project 4',
+        title: '[✨] DONATE ME',
         role: 'Scripter & Tester',
         description: 'Wrote efficient Lua scripts and conducted comprehensive testing. Improved game stability and user experience.',
         link: 'https://www.roblox.com/share?code=d66f539b32d5b54495694929e74d4366&type=ExperienceDetails&stamp=1777290458986',
-        icon: '💻',
+        image: 'game4.png',
         tags: ['#Lua', '#Testing', '#Performance']
     },
     {
-        title: 'Game Project 5',
+        title: '[♾️] INFINITE DONATE',
         role: 'UI/UX Designer',
         description: 'Designed beautiful and functional user interfaces. Focused on modern design trends and user satisfaction.',
         link: 'https://www.roblox.com/share?code=d08c57b316e2ac49ada65d68ceac6535&type=ExperienceDetails&stamp=1777290507806',
-        icon: '✨',
+        image: 'game5.png',
         tags: ['#UI Design', '#Modern Design', '#UX']
+    },
+    {
+        title: 'Velocity Legends',
+        role: 'Game Developer',
+        description: 'High-speed racing game with stunning visuals and smooth gameplay. Worked on performance optimization and car mechanics.',
+        link: '#',
+        image: 'game6.png',
+        tags: ['#Racing', '#Performance', '#Gameplay']
     }
 ];
 
@@ -54,8 +62,7 @@ function populateWorks() {
         const tagsHTML = game.tags.map(tag => `<span>${tag}</span>`).join('');
         
         card.innerHTML = `
-            <div class="work-image" style="background: linear-gradient(135deg, hsl(${index * 60}, 70%, 50%), hsl(${index * 60 + 30}, 70%, 60%));">
-                ${game.icon}
+            <div class="work-image" style="background-image: url('${game.image}'); background-size: cover; background-position: center;">
             </div>
             <div class="work-info">
                 <h3>${game.title}</h3>
